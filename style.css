@@ -490,18 +490,6 @@ ul {
     font-size: 15px;
 }
 
-/* ── Contact ─────────────────────────────────── */
-.contact-lead {
-    color: var(--text-mute);
-    margin-bottom: 24px;
-}
-
-.contact-links {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-}
-
 /* ── 푸터 ────────────────────────────────────── */
 .site-footer {
     padding: 30px 0;
