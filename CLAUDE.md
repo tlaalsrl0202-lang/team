@@ -31,6 +31,13 @@
 \- 본문에 `## 변경 내용`, `## 확인 방법` 섹션 포함
 
 
+\## 담당 영역
+
+\- 팀장(심민기): `index.html` 뼈대, `css/base.css`,`README.md`
+\- 주수빈: `#hero`, `#about` 블록, `css/hero.css`
+\- 손혜은: `#members`, `#contact` 블록, `css/members.css`, `css/contact.css`
+\- 다른 사람 담당 파일은 절대 수정하지 말 것
+
 
 \## 금지 사항
 
