@@ -29,6 +29,8 @@
     <meta property="og:type" content="website" />
 
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/members.css" />
+    <link rel="stylesheet" href="css/contact.css" />
 </head>
 
 <body>
@@ -43,6 +45,7 @@
             </button>
 
             <nav class="nav">
+                <a href="#members">Members</a>
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
@@ -78,10 +81,72 @@
             </div>
         </section>
 
-        <!-- ═══════════ 2. About Me ═══════════ -->
+        <!-- ═══════════ 2. Members ═══════════ -->
+        <section id="members" class="section reveal">
+            <div class="container">
+                <h2 class="section-title"><span class="num">01</span> Members</h2>
+                <p class="members-lead">산공 4학년들이 모여 만들고 있습니다.</p>
+
+                <!--
+          ━━━ 팀원 카드 ━━━
+          팀원 수만큼 아래 <li> 하나를 통째로 복사해서 늘린다.
+          · 사진   — 정사각형 이미지. 지금은 이니셜 아바타로 생성되는 더미 이미지 사용 중. 실제 사진으로 바꾸려면
+                    images/ 에 넣고 이 src만 교체 (없으면 .member-photo <div> 통째로 삭제)
+          · 역할   — 이 사람이 실제로 맡은 파일/블록
+          · 소개   — 한 문장
+          · 링크   — GitHub, 이메일. 없으면 <a> 삭제
+        -->
+                <ul class="member-grid">
+                    <li class="member-card">
+                        <div class="member-photo">
+                            <img src="https://ui-avatars.com/api/?name=심민기&background=e3562a&color=fff&size=240"
+                                alt="심민기 프로필 이미지" />
+                        </div>
+                        <h3 class="member-name">심민기</h3>
+                        <p class="member-role">팀장 · index.html 뼈대, css/base.css, README.md</p>
+                        <p class="member-desc">26살 · 4학년</p>
+                        <div class="member-links">
+                            <a href="https://github.com/tlaalsrl0202-lang" target="_blank" rel="noopener"
+                                class="member-link">GitHub →</a>
+                            <a href="mailto:tlaalsrl0202@gmail.com" class="member-link">Email →</a>
+                        </div>
+                    </li>
+                    <li class="member-card">
+                        <div class="member-photo">
+                            <img src="https://ui-avatars.com/api/?name=주수빈&background=e3562a&color=fff&size=240"
+                                alt="주수빈 프로필 이미지" />
+                        </div>
+                        <h3 class="member-name">주수빈</h3>
+                        <p class="member-role">#hero, #about, css/hero.css</p>
+                        <p class="member-desc">23살 · 4학년</p>
+                        <div class="member-links">
+                            <a href="https://github.com/JudyJu001" target="_blank" rel="noopener"
+                                class="member-link">GitHub →</a>
+                            <a href="mailto:joosb0415@naver.com" class="member-link">Email →</a>
+                        </div>
+                    </li>
+                    <li class="member-card">
+                        <div class="member-photo">
+                            <img src="https://ui-avatars.com/api/?name=손혜은&background=e3562a&color=fff&size=240"
+                                alt="손혜은 프로필 이미지" />
+                        </div>
+                        <h3 class="member-name">손혜은</h3>
+                        <p class="member-role">#members, #contact, css/members.css, css/contact.css</p>
+                        <p class="member-desc">23살 · 4학년</p>
+                        <div class="member-links">
+                            <a href="https://github.com/hyeeunun" target="_blank" rel="noopener"
+                                class="member-link">GitHub →</a>
+                            <a href="mailto:hyeeun0875@gmail.com" class="member-link">Email →</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ═══════════ 3. About Me ═══════════ -->
         <section id="about" class="section reveal">
             <div class="container">
-                <h2 class="section-title"><span class="num">01</span> About Me</h2>
+                <h2 class="section-title"><span class="num">02</span> About Me</h2>
 
                 <div class="about-wrap">
                     <!-- 프로필 이미지. 정사각형 이미지를 넣으면 동그랗게 잘려서 보인다. 없으면 이 <div> 통째로 삭제 -->
@@ -112,10 +177,10 @@
             </div>
         </section>
 
-        <!-- ═══════════ 3. Tech Stack ═══════════ -->
+        <!-- ═══════════ 4. Tech Stack ═══════════ -->
         <section id="skills" class="section section-alt reveal">
             <div class="container">
-                <h2 class="section-title"><span class="num">02</span> Tech Stack</h2>
+                <h2 class="section-title"><span class="num">03</span> Tech Stack</h2>
 
                 <!--
           ⚠️ 능숙한 것은 6~8개까지만.
@@ -138,10 +203,10 @@
             </div>
         </section>
 
-        <!-- ═══════════ 4. Projects ═══════════ -->
+        <!-- ═══════════ 5. Projects ═══════════ -->
         <section id="projects" class="section reveal">
             <div class="container">
-                <h2 class="section-title"><span class="num">03</span> Projects</h2>
+                <h2 class="section-title"><span class="num">04</span> Projects</h2>
 
                 <!--
           ━━━ 프로젝트 카드 ━━━
@@ -276,10 +341,10 @@
             </div>
         </section>
 
-        <!-- ═══════════ 5. Activities ═══════════ -->
+        <!-- ═══════════ 6. Activities ═══════════ -->
         <section id="activities" class="section section-alt reveal">
             <div class="container">
-                <h2 class="section-title"><span class="num">04</span> Activities</h2>
+                <h2 class="section-title"><span class="num">05</span> Activities</h2>
 
                 <!-- 수상 · 동아리 · 대외활동 · 인턴 · 자격증. 최신순 4~6줄. 없으면 섹션 전체 삭제 -->
                 <ul class="timeline">
@@ -303,11 +368,11 @@
             </div>
         </section>
 
-        <!-- ═══════════ 6. Contact ═══════════ -->
+        <!-- ═══════════ 7. Contact ═══════════ -->
         <section id="contact" class="section reveal">
             <div class="container">
-                <h2 class="section-title"><span class="num">05</span> Contact</h2>
-                <p class="contact-lead">{{연락 관련 한 줄 — 예: 함께 만들고 싶은 것이 있다면 편하게 연락 주세요.}}</p>
+                <h2 class="section-title"><span class="num">06</span> Contact</h2>
+                <p class="contact-lead">프로젝트 관련 문의는 팀장에게 편하게 연락 주세요.</p>
 
                 <!--
           넣을 것    : 이메일 · GitHub · 블로그 · LinkedIn
@@ -315,10 +380,9 @@
           안 쓰는 줄은 <a> 통째로 삭제
         -->
                 <div class="contact-links">
-                    <a href="mailto:{{내이메일}}" class="btn btn-primary">이메일 보내기</a>
-                    <a href="https://github.com/{{내아이디}}" target="_blank" rel="noopener"
+                    <a href="mailto:tlaalsrl0202@gmail.com" class="btn btn-primary">이메일 보내기</a>
+                    <a href="https://github.com/tlaalsrl0202-lang" target="_blank" rel="noopener"
                         class="btn btn-ghost">GitHub</a>
-                    <a href="{{블로그 주소}}" target="_blank" rel="noopener" class="btn btn-ghost">Blog</a>
                 </div>
             </div>
         </section>
